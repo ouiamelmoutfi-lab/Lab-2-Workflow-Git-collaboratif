@@ -52,3 +52,21 @@ node app.js
 - PR #2 : https://github.com/ouiamelmoutfi-lab/Lab-2-Workflow-Git-collaboratif/pull/2 (`feature/salutation` → `main`, fusionnée)
 
 > **Remarque :** GitHub n’autorise pas l’auto-approbation d’une Pull Request depuis le même compte. La revue de code a donc été enregistrée sous forme de commentaire de revue sur la PR #2 avant la fusion.
+
+## Captures GitHub réelles
+
+**Figure 10 — Page principale du dépôt GitHub.** Dépôt `Lab-2-Workflow-Git-collaboratif` publié avec ses fichiers et son historique.
+
+![Dépôt GitHub Lab 2](captures/10-github-repo.png)
+
+**Figure 11 — Pull Request #1 fusionnée (`feature/compteur` → `main`).**
+
+![PR #1 fusionnée](captures/13-github-pr1-merged.png)
+
+**Figure 12 — Pull Request #2 fusionnée (`feature/salutation` → `main`).**
+
+![PR #2 fusionnée](captures/11-github-pr2-merged.png)
+
+**Figure 13 — Modifications (Diff) de la Pull Request #2.** Vue `Files changed` montrant `app.js` avec les deux fonctions conservées après résolution du conflit.
+
+![Diff PR #2](captures/12-github-pr2-diff.png)
