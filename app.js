@@ -1,3 +1,4 @@
+// Retourne un message de salutation personnalisé
 function saluer(nom) {
   return `Bonjour, ${nom} !`;
 }
